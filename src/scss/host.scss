@@ -1,0 +1,55 @@
+.host {
+  padding: 100px 0;
+}
+
+.host-block {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.host-info {
+  width: 45%;
+}
+
+.host-info__arrow {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  background-color: #118da8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.host-info__arrow:hover {
+  background-color: #0e7288;
+}
+
+.host-info__subtitle {
+  color: #118da8;
+  font-size: 18px;
+}
+
+.host-info__title {
+  margin: 10px 0 28px;
+  color: #ffffff;
+  font-size: 65px;
+  font-weight: 400;
+}
+
+.host-info__text {
+  margin-bottom: 30px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 22px;
+  line-height: 1.5;
+}
+
+.host__img {
+  width: 50%;
+  border-radius: 12px;
+  object-fit: cover;
+}

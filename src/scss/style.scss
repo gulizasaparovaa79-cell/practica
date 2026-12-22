@@ -1,0 +1,49 @@
+@import "./header.scss";
+@import "./home.scss";
+@import "./episodes.scss";
+@import "./host.scss";
+@import "./subscribe.scss";
+@import "./footer.scss";
+@import "./reviews.scss";
+@import "./media.scss";
+
+
+
+
+
+html {
+  scroll-behavior: smooth;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #191919;
+  color: #ffffff;
+  font-family: sans-serif;
+}
+
+.container {
+  width: 1300px;
+  max-width: 90%;
+  margin: 0 auto;
+}
+
+.btn {
+  background-color: #118da8;
+  color: #ffffff;
+  font-size: 17px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  align-self: flex-start;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0e7288;
+}

@@ -1,0 +1,57 @@
+.footer {
+  padding: 100px 0;
+}
+
+.footer-block {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.footer-brand__logo {
+  color: #ffffff;
+  font-size: 36px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.footer-brand__socials {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-brand__socials img {
+  width: 24px;
+  height: 24px;
+}
+
+.footer-nav {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.footer-nav__link {
+  color: #ffffff;
+  font-size: 17px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-nav__link:hover {
+  color: #118da8;
+}
+
+.footer-platforms {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+
+.footer-platforms img {
+  width: 32px;
+  height: 32px;
+}
